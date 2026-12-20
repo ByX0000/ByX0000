@@ -78,7 +78,7 @@ Around the bench: the wiki (React / Next.js, GitLab CI/CD), a celiac community a
 │   domains:                                                           │
 │     - synthetic_biology   # iGEM · ZipTide · dry-lab automation      │
 │     - robotics            # FRC swerve build · Gotham 2027           │
-│     - computer_science    # Oracle Academy · CS50x community         │
+│     - computer_science    # Oracle Academy                           │
 │     - open_science        # exoplanet search · GenBankası            │
 │     - cultural_heritage   # 7 Bölge 7 Okul                           │
 │     - edtech              # Mentor Portal · EduChain · Fermuar       │
@@ -125,7 +125,6 @@ I come from a background in **literary writing and journalism** (Evrensel gazete
 | **Dec** | **FRC sponsorships:** 4A Elektrik and parent-community support secured; Netaş agreement in its final round | Robotics | 🤝 Active |
 | **Nov 30** | **Exoplanet hunting pipeline** (`avci`): lightkurve + TLS over NASA MAST TESS/Kepler data. Validated by recovering **Pi Mensae c** (P = 6.2679 d) | Open Science | 🔭 Scanning |
 | **Dec** | **Oracle Academy** institutional membership and accreditation; 100-seat programme with entrance exam, classes from Dec 21 | CS Education | 🟢 Live |
-| **Dec** | **CS50x Community** founded around Harvard's CS50x course | CS Education | 🟢 Live |
 | **Dec 12** | **`dilin-sinirlari`** agent skill, built from my TÜBİTAK-awarded work *"Dilin Sınırları İçinde ve Dışında"*: dice-drawn imagery as a creative problem-solving engine, in both directions | AI Tools | ✅ Shipped |
 | **Dec** | **TÜBİTAK 2204-A** research lines: Drosophila connectome LIF model, Galton-board animal behaviour, Physarum non-neural learning, GPU-compute commoditization, peptide pipeline, 7-region corpus phylogenetics | Student Research | 🏗 Applying |
 | **Dec** | **iGEM 2027 team selection** under way; next season focuses on automating the dry lab | iGEM | 🔄 In progress |
@@ -167,7 +166,6 @@ mindmap
       Marine Robotics Team
     💻 Computer Science
       Oracle Academy
-      CS50x Community
       Agent Skills
     🔭 Open Science
       Exoplanet Hunt · TESS
@@ -314,12 +312,10 @@ Inspired by amateurs finding planet candidates with AI, I built a full search pi
 </td>
 <td width="50%" valign="top">
 
-### 💻 Oracle Academy & CS50x
+### 💻 Oracle Academy
 **A computer science track inside a public school**
 
 The school is now an accredited **Oracle Academy** member institution. As coordinator I run a **100-seat programme** with an entrance exam; classes start **December 21, 2026**.
-
-Alongside it, a student-run **CS50x Community** works through Harvard's CS50x together: a community, not a study group.
 
 </td>
 </tr>
@@ -657,7 +653,6 @@ gantt
 
     section Computer Science
     Oracle Academy classes         :active, ora, 2026-12-21, 160d
-    CS50x Community                :active, cs50, 2026-12-01, 180d
 
     section Open Science
     Exoplanet batch scan           :exo, 2027-01-01, 90d
@@ -686,7 +681,7 @@ gantt
 🧬 **iGEM collaborations**, high school teams and university mentorship alike, especially dry-lab tooling
 🤖 **FRC mentorship and sponsorship** for rookie teams in Türkiye
 🔭 **Open-science projects** with students: astronomy data, bioinformatics, computational biology
-💻 **CS education**: Oracle Academy, CS50, project-based programming tracks
+💻 **CS education**: Oracle Academy, project-based programming tracks
 📚 **EdTech co-development**: mentorship portals, student dashboards
 🎨 **Creative projects**: AI animation, generative art, cross-modal data art
 
