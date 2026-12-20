@@ -228,8 +228,7 @@ def hero():
 <rect x="72" y="168" height="4" rx="2" fill="#1f6feb" width="0"><animate attributeName="width" values="0;240;240;0" keyTimes="0;0.15;0.85;1" dur="9s" repeatCount="indefinite"/></rect>
 <rect x="72" y="168" height="4" rx="2" fill="#a371f7" width="0" opacity="0.8"><animate attributeName="width" values="0;0;120;120;0" keyTimes="0;0.12;0.3;0.85;1" dur="9s" repeatCount="indefinite"/></rect>
 {"".join(role_txt)}
-<text x="72" y="254" class="tag">$ build --at education × ai × synthetic-biology × open-knowledge</text>
-<rect x="676" y="240" width="9" height="18" fill="#58a6ff"><animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/></rect>
+<text x="72" y="254" class="tag">$ build --at education × ai × synthetic-biology × open-knowledge <tspan fill="#58a6ff">▌<animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/></tspan></text>
 {"".join(chip_svg)}
 {"".join(helix)}
 <text x="990" y="262" text-anchor="middle" class="small">ZIPTIDE · ZONULIN / TJ</text>
@@ -286,7 +285,7 @@ def gold():
 .sub{{font:400 16px {FONT};fill:#8b949e}}
 .chip{{font:700 13px {FONT};fill:#f2cc60}}
 .mtxt{{font:800 22px {FONT};fill:#5c3d00;letter-spacing:2px}}
-.myr{{font:800 15px {FONT};fill:#5c3d00;letter-spacing:3px}}'''
+.myr{{font:800 13px {FONT};fill:#5c3d00;letter-spacing:2px}}'''
     body = f'''<g clip-path="url(#card)">
 <rect width="{W}" height="{H}" fill="url(#gbg)"/>
 <rect width="300" height="{H}" fill="url(#sweep)"><animate attributeName="x" values="-300;1200" dur="6s" repeatCount="indefinite"/></rect>
